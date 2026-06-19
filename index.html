@@ -254,30 +254,16 @@ footer{border-top:1px solid var(--border);padding:1.8rem 2rem;text-align:center;
                 <stop offset="50%" stop-color="#6366F1"/>
                 <stop offset="100%" stop-color="#22D3EE"/>
               </linearGradient>
-              <linearGradient id="hexFill" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#0e0e2a"/>
-                <stop offset="100%" stop-color="#07071a"/>
-              </linearGradient>
+              <clipPath id="hexClip">
+                <polygon points="90,8 168,50 168,146 90,188 12,146 12,50"/>
+              </clipPath>
             </defs>
-            <!-- Hexagon path (flat-top, centered) -->
-            <polygon class="hex-inner" points="90,8 168,50 168,146 90,188 12,146 12,50"
-              fill="url(#hexFill)" stroke="url(#hexGrad)" stroke-width="1.5"/>
-            <!-- Placeholder content -->
-            <text x="90" y="85" text-anchor="middle" fill="#A78BFA" font-family="JetBrains Mono, monospace" font-size="11" opacity="0.6">[ photo ]</text>
-            <text x="90" y="106" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9">placeholder</text>
-            <!-- Subtle neural dots -->
-            <circle cx="90" cy="50" r="3" fill="#7C3AED" opacity="0.5"/>
-            <circle cx="130" cy="72" r="2" fill="#6366F1" opacity="0.4"/>
-            <circle cx="130" cy="124" r="2" fill="#22D3EE" opacity="0.4"/>
-            <circle cx="90" cy="148" r="3" fill="#7C3AED" opacity="0.5"/>
-            <circle cx="50" cy="124" r="2" fill="#6366F1" opacity="0.4"/>
-            <circle cx="50" cy="72" r="2" fill="#22D3EE" opacity="0.4"/>
-            <line x1="90" y1="50" x2="130" y2="72" stroke="#7C3AED" stroke-width="0.5" opacity="0.3"/>
-            <line x1="130" y1="72" x2="130" y2="124" stroke="#6366F1" stroke-width="0.5" opacity="0.3"/>
-            <line x1="130" y1="124" x2="90" y2="148" stroke="#22D3EE" stroke-width="0.5" opacity="0.3"/>
-            <line x1="90" y1="148" x2="50" y2="124" stroke="#7C3AED" stroke-width="0.5" opacity="0.3"/>
-            <line x1="50" y1="124" x2="50" y2="72" stroke="#6366F1" stroke-width="0.5" opacity="0.3"/>
-            <line x1="50" y1="72" x2="90" y2="50" stroke="#22D3EE" stroke-width="0.5" opacity="0.3"/>
+            <!-- Photo clipped to hexagon -->
+            <image href="portfolio_img.png" x="12" y="8" width="156" height="180"
+              preserveAspectRatio="xMidYMid slice" clip-path="url(#hexClip)"/>
+            <!-- Hexagon border -->
+            <polygon points="90,8 168,50 168,146 90,188 12,146 12,50"
+              fill="none" stroke="url(#hexGrad)" stroke-width="1.5"/>
           </svg>
         </div>
         <p class="photo-placeholder-text">Bangalore, India<br>+91 7204521787</p>
